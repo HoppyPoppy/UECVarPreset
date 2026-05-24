@@ -1,0 +1,32 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Keep compiled localization (required for editor language switching without rebuilding)
+!Content/
+!Content/Localization/
+!Content/Localization/**/*
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local docs placeholders (optional)
+docs/**/*.local.md

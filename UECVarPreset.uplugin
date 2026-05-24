@@ -1,0 +1,31 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "UECVarPreset",
+	"Description": "Save, share, and apply console variable presets in the Unreal Editor.",
+	"Category": "Editor",
+	"CreatedBy": "UECVarPreset Contributors",
+	"CreatedByURL": "https://github.com/HoppyPoppy",
+	"DocsURL": "https://github.com/HoppyPoppy/UECVarPreset#readme",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/HoppyPoppy/UECVarPreset/issues",
+	"EngineVersion": "5.7.0",
+	"EnabledByDefault": true,
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "UECVarPresetEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	],
+	"LocalizationTargets": [
+		{
+			"Name": "UECVarPreset",
+			"LoadingPolicy": "Always"
+		}
+	]
+}

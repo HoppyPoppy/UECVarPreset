@@ -1,0 +1,407 @@
+﻿# UECVarPreset Japanese translation.
+# Fill out your copyright notice in the Description page of Project Settings.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: UECVarPreset\n"
+"POT-Creation-Date: 2026-05-24 08:31\n"
+"PO-Revision-Date: 2026-05-24 08:31\n"
+"Language-Team: \n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Key:	Dup
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(101)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(101)
+msgctxt "UECVarPreset,Dup"
+msgid "Dup"
+msgstr "複製"
+
+#. Key:	Del
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(105)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(105)
+msgctxt "UECVarPreset,Del"
+msgid "Del"
+msgstr "削除"
+
+#. Key:	NameLabel
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(123)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(123)
+msgctxt "UECVarPreset,NameLabel"
+msgid "Name:"
+msgstr "名前:"
+
+#. Key:	CatLabel
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(133)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(133)
+msgctxt "UECVarPreset,CatLabel"
+msgid "Category:"
+msgstr "カテゴリ:"
+
+#. Key:	Rename
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(143)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(143)
+msgctxt "UECVarPreset,Rename"
+msgid "Rename"
+msgstr "名前変更"
+
+#. Key:	DescLabel
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(153)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(153)
+msgctxt "UECVarPreset,DescLabel"
+msgid "Description:"
+msgstr "説明:"
+
+#. Key:	TagsLabel
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(163)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(163)
+msgctxt "UECVarPreset,TagsLabel"
+msgid "Tags:"
+msgstr "タグ:"
+
+#. Key:	TagsHint
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(170)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(170)
+msgctxt "UECVarPreset,TagsHint"
+msgid "comma, separated"
+msgstr "カンマ区切り"
+
+#. Key:	CVarName
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(185)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(185)
+msgctxt "UECVarPreset,CVarName"
+msgid "CVar Name"
+msgstr "CVar 名"
+
+#. Key:	CVarValue
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(188)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(188)
+msgctxt "UECVarPreset,CVarValue"
+msgid "Value"
+msgstr "値"
+
+#. Key:	FavLabel
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(196)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(196)
+msgctxt "UECVarPreset,FavLabel"
+msgid "Favorites (click to add to preset):"
+msgstr "お気に入り（クリックでプリセットに追加）:"
+
+#. Key:	Add
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(210)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(210)
+msgctxt "UECVarPreset,Add"
+msgid "Add CVar"
+msgstr "CVar 追加"
+
+#. Key:	Remove
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(214)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(214)
+msgctxt "UECVarPreset,Remove"
+msgid "Remove"
+msgstr "削除"
+
+#. Key:	Refresh
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(218)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(218)
+msgctxt "UECVarPreset,Refresh"
+msgid "Refresh Values"
+msgstr "値を更新"
+
+#. Key:	Paste
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(222)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(222)
+msgctxt "UECVarPreset,Paste"
+msgid "Paste Clipboard"
+msgstr "クリップボードから貼り付け"
+
+#. Key:	FavAdd
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(226)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(226)
+msgctxt "UECVarPreset,FavAdd"
+msgid "★ Favorite"
+msgstr "★ お気に入り"
+
+#. Key:	Apply
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(230)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(230)
+msgctxt "UECVarPreset,Apply"
+msgid "Apply"
+msgstr "適用"
+
+#. Key:	Save
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(234)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(234)
+msgctxt "UECVarPreset,Save"
+msgid "Save"
+msgstr "保存"
+
+#. Key:	Import
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(238)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(238)
+msgctxt "UECVarPreset,Import"
+msgid "Import JSON"
+msgstr "JSON インポート"
+
+#. Key:	Export
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(242)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(242)
+msgctxt "UECVarPreset,Export"
+msgid "Export JSON"
+msgstr "JSON エクスポート"
+
+#. Key:	ExportIni
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(246)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(246)
+msgctxt "UECVarPreset,ExportIni"
+msgid "Export .ini"
+msgstr ".ini エクスポート"
+
+#. Key:	FavTip
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(361)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(361)
+msgctxt "UECVarPreset,FavTip"
+msgid "{0}\n{1}"
+msgstr "{0}\n{1}"
+
+#. Key:	PanelHint
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(42)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(42)
+msgctxt "UECVarPreset,PanelHint"
+msgid "Presets: Config/UECVarPreset/Presets/  |  Favorites: Config/UECVarPreset/Favorites.json"
+msgstr "プリセット: Config/UECVarPreset/Presets/  |  お気に入り: Config/UECVarPreset/Favorites.json"
+
+#. Key:	DeleteConfirm
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(560)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(560)
+msgctxt "UECVarPreset,DeleteConfirm"
+msgid "Delete preset '{0}'?"
+msgstr "プリセット '{0}' を削除しますか？"
+
+#. Key:	NoName
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(615)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(615)
+msgctxt "UECVarPreset,NoName"
+msgid "Enter a preset name before saving."
+msgstr "保存する前にプリセット名を入力してください。"
+
+#. Key:	Applied
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(639)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(639)
+msgctxt "UECVarPreset,Applied"
+msgid "Applied {0} console variable(s)."
+msgstr "{0} 件のコンソール変数を適用しました。"
+
+#. Key:	FilterHint
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(64)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(64)
+msgctxt "UECVarPreset,FilterHint"
+msgid "Search name, tags, description"
+msgstr "名前・タグ・説明で検索"
+
+#. Key:	ClipEmpty
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(678)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(678)
+msgctxt "UECVarPreset,ClipEmpty"
+msgid "Clipboard is empty."
+msgstr "クリップボードが空です。"
+
+#. Key:	ClipParseFail
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(686)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(686)
+msgctxt "UECVarPreset,ClipParseFail"
+msgid "No CVar lines found in clipboard."
+msgstr "クリップボードに CVar 行が見つかりません。"
+
+#. Key:	IniWarn
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(705)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(705)
+msgctxt "UECVarPreset,IniWarn"
+msgid "Export to ConsoleVariables.ini?\n\nCVars in [Startup] are applied on editor/game launch and persist on disk.\nOnly export to Config/ConsoleVariables.ini if you intend permanent startup changes.\n\nContinue?"
+msgstr "ConsoleVariables.ini にエクスポートしますか？\n\n[Startup] の CVar はエディタ/ゲーム起動時に適用され、ディスクに永続化されます。\n起動時の恒久的な変更が必要な場合のみ Config/ConsoleVariables.ini にエクスポートしてください。\n\n続行しますか？"
+
+#. Key:	CategoryFilterHint
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(73)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(73)
+msgctxt "UECVarPreset,CategoryFilterHint"
+msgid "Category filter (exact, empty = all)"
+msgstr "カテゴリフィルタ（完全一致、空欄ですべて）"
+
+#. Key:	IniDone
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(739)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(739)
+msgctxt "UECVarPreset,IniDone"
+msgid "Appended preset to:\n{0}"
+msgstr "プリセットを追記しました:\n{0}"
+
+#. Key:	FavSelect
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(750)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(750)
+msgctxt "UECVarPreset,FavSelect"
+msgid "Select one or more CVar rows to add to favorites."
+msgstr "お気に入りに追加する CVar 行を1つ以上選択してください。"
+
+#. Key:	PresetColumn
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(86)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(86)
+msgctxt "UECVarPreset,PresetColumn"
+msgid "Preset"
+msgstr "プリセット"
+
+#. Key:	New
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(97)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/SUECVarPresetPanel.cpp(97)
+msgctxt "UECVarPreset,New"
+msgid "New"
+msgstr "新規"
+
+#. Key:	TabTitle
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetEditorModule.cpp(26)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetEditorModule.cpp(26)
+msgctxt "UECVarPreset,TabTitle"
+msgid "CVar Presets"
+msgstr "CVar プリセット"
+
+#. Key:	TabTooltip
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetEditorModule.cpp(27)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetEditorModule.cpp(27)
+msgctxt "UECVarPreset,TabTooltip"
+msgid "Manage console variable presets."
+msgstr "コンソール変数プリセットを管理します。"
+
+#. Key:	Err_SerializeJson
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(168)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(168)
+msgctxt "UECVarPreset,Err_SerializeJson"
+msgid "Failed to serialize JSON."
+msgstr "JSON のシリアライズに失敗しました。"
+
+#. Key:	Err_InvalidJson
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(180)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(180)
+msgctxt "UECVarPreset,Err_InvalidJson"
+msgid "Invalid JSON."
+msgstr "無効な JSON です。"
+
+#. Key:	Err_UnsupportedSchema
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(187)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(187)
+msgctxt "UECVarPreset,Err_UnsupportedSchema"
+msgid "Unsupported or missing SchemaVersion (expected 1)."
+msgstr "未対応または SchemaVersion がありません（1 が必要です）。"
+
+#. Key:	Err_PresetNameRequired
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(236)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(236)
+msgctxt "UECVarPreset,Err_PresetNameRequired"
+msgid "PresetName is required."
+msgstr "PresetName が必要です。"
+
+#. Key:	Err_CouldNotReadPreset
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(272)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(272)
+msgctxt "UECVarPreset,Err_CouldNotReadPreset"
+msgid "Could not read preset file: {Path}"
+msgstr "プリセットファイルを読み込めません: {Path}"
+
+#. Key:	Err_PresetNameEmpty
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(290)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(290)
+msgctxt "UECVarPreset,Err_PresetNameEmpty"
+msgid "Preset name is empty."
+msgstr "プリセット名が空です。"
+
+#. Key:	Err_CouldNotWritePreset
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(314)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(314)
+msgctxt "UECVarPreset,Err_CouldNotWritePreset"
+msgid "Could not write preset file: {Path}"
+msgstr "プリセットファイルを書き込めません: {Path}"
+
+#. Key:	Err_PresetFileNotExist
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(337)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(337)
+msgctxt "UECVarPreset,Err_PresetFileNotExist"
+msgid "Preset file does not exist."
+msgstr "プリセットファイルが存在しません。"
+
+#. Key:	Err_CouldNotDelete
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(344)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(344)
+msgctxt "UECVarPreset,Err_CouldNotDelete"
+msgid "Could not delete: {Path}"
+msgstr "削除できません: {Path}"
+
+#. Key:	Err_NewPresetNameEmpty
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(370)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(370)
+msgctxt "UECVarPreset,Err_NewPresetNameEmpty"
+msgid "New preset name is empty."
+msgstr "新しいプリセット名が空です。"
+
+#. Key:	Err_CouldNotWrite
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(402)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(402)
+msgctxt "UECVarPreset,Err_CouldNotWrite"
+msgid "Could not write: {Path}"
+msgstr "書き込めません: {Path}"
+
+#. Key:	Err_CouldNotRead
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(416)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(416)
+msgctxt "UECVarPreset,Err_CouldNotRead"
+msgid "Could not read: {Path}"
+msgstr "読み込めません: {Path}"
+
+#. Key:	Err_NoVariablesToExport
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(510)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(510)
+msgctxt "UECVarPreset,Err_NoVariablesToExport"
+msgid "Preset has no variables to export."
+msgstr "エクスポートする変数がありません。"
+
+#. Key:	Err_CouldNotWriteIni
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(562)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(562)
+msgctxt "UECVarPreset,Err_CouldNotWriteIni"
+msgid "Could not write: {Path}"
+msgstr "書き込めません: {Path}"
+
+#. Key:	Err_CouldNotReadFavorites
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(586)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(586)
+msgctxt "UECVarPreset,Err_CouldNotReadFavorites"
+msgid "Could not read favorites: {Path}"
+msgstr "お気に入りを読み込めません: {Path}"
+
+#. Key:	Err_InvalidFavoritesJson
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(595)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(595)
+msgctxt "UECVarPreset,Err_InvalidFavoritesJson"
+msgid "Invalid favorites JSON."
+msgstr "お気に入りの JSON が無効です。"
+
+#. Key:	Err_SerializeFavorites
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(652)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(652)
+msgctxt "UECVarPreset,Err_SerializeFavorites"
+msgid "Failed to serialize favorites."
+msgstr "お気に入りのシリアライズに失敗しました。"
+
+#. Key:	Err_CouldNotWriteFavorites
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(658)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(658)
+msgctxt "UECVarPreset,Err_CouldNotWriteFavorites"
+msgid "Could not write Favorites.json."
+msgstr "Favorites.json を書き込めません。"
+
+#. Key:	Err_CVarNameEmpty
+#. SourceLocation:	Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(670)
+#: Plugins/UECVarPreset/Source/UECVarPresetEditor/Private/UECVarPresetManager.cpp(670)
+msgctxt "UECVarPreset,Err_CVarNameEmpty"
+msgid "CVar name is empty."
+msgstr "CVar 名が空です。"
+
