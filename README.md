@@ -1,5 +1,9 @@
 # UECVarPreset
 
+[![Release](https://img.shields.io/github/v/release/HoppyPoppy/UECVarPreset)](https://github.com/HoppyPoppy/UECVarPreset/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![UE](https://img.shields.io/badge/Unreal-5.7-0E1128?logo=unrealengine)](https://www.unrealengine.com/)
+
 **CVar Preset Manager** — Unreal Editor plugin for UE **5.7**
 
 Save, organize, and apply console variable (CVar) presets in the editor. **Editor-only** — no runtime impact on packaged builds.
@@ -72,7 +76,7 @@ cd YourProject
 
 ## Release status
 
-**v1.0.0** — published on [GitHub](https://github.com/HoppyPoppy/UECVarPreset). Windows Editor QA: [QA_SMOKE_TEST.md](docs/QA_SMOKE_TEST.md).
+**v1.0.0** — [published on GitHub](https://github.com/HoppyPoppy/UECVarPreset/releases/tag/v1.0.0). Windows Editor QA: [QA_SMOKE_TEST.md](docs/QA_SMOKE_TEST.md).
 
 ## License
 
